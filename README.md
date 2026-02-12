@@ -17,3 +17,10 @@
 
 - Install all requirements with `pip install -r requirements.txt`
 - run `python app.py`. You should see a local server running! You can confirm this by going to `http://127.0.0.1:5000` -- you should see a message `Flask with MySQL is set up!`.
+
+- Download the database
+
+```sh
+git lfs install
+git lfs pull
+```
